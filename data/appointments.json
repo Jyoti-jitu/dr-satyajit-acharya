@@ -1,0 +1,57 @@
+[
+  {
+    "id": "apt-1793864477817",
+    "status": "Confirmed",
+    "createdAt": "2026-11-05T07:41:17.817Z",
+    "patientName": "Ananya Mishra",
+    "mobile": "+91 94371 99887",
+    "email": "ananya@example.com",
+    "location": "sum-ultimate-medicare",
+    "locationName": "SUM Ultimate Medicare, Bhubaneswar",
+    "preferredDate": "2024-11-20",
+    "preferredTime": "11:00 AM",
+    "enquiry": "Wheezing and persistent nocturnal cough.",
+    "updatedAt": "2026-11-05T07:41:24.821Z",
+    "confirmedAt": "2026-11-05T07:41:24.821Z"
+  },
+  {
+    "id": "apt-101",
+    "patientName": "Debasis Mohapatra",
+    "mobile": "+91 98610 12345",
+    "email": "debasis.m@example.com",
+    "location": "sum-ultimate-medicare",
+    "locationName": "SUM Ultimate Medicare, Bhubaneswar",
+    "preferredDate": "2024-11-12",
+    "preferredTime": "11:30 AM",
+    "enquiry": "Suffering from persistent dry cough and exertional breathlessness for 6 weeks. Seeking second opinion on HRCT scan.",
+    "status": "Confirmed",
+    "createdAt": "2026-11-03T07:41:00.969Z",
+    "confirmedAt": "2026-11-04T07:41:00.970Z"
+  },
+  {
+    "id": "apt-102",
+    "patientName": "Sunita Priyadarshini",
+    "mobile": "+91 94370 54321",
+    "email": "sunita.p@example.com",
+    "location": "sum-ultimate-medicare",
+    "locationName": "SUM Ultimate Medicare, Bhubaneswar",
+    "preferredDate": "2024-11-14",
+    "preferredTime": "02:00 PM",
+    "enquiry": "Nighttime snoring and excessive daytime fatigue. Doctor recommended a Polysomnography (Sleep study).",
+    "status": "Pending",
+    "createdAt": "2026-11-04T07:41:00.970Z"
+  },
+  {
+    "id": "apt-103",
+    "patientName": "Rajendra Kumar Nayak",
+    "mobile": "+91 91240 88990",
+    "email": "",
+    "location": "respitronics-clinic",
+    "locationName": "Respitronics Advanced Chest Clinic, Khandagiri",
+    "preferredDate": "2024-11-15",
+    "preferredTime": "06:30 PM",
+    "enquiry": "Asthma inhaler technique review and seasonal wheezing flare-up evaluation.",
+    "status": "Pending",
+    "createdAt": "2026-11-05T02:41:00.970Z"
+  }
+]
